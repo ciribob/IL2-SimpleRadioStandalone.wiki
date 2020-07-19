@@ -1,5 +1,10 @@
-
 # Quick-Start Guide for IL-2: SRS
+
+- [Quick-Start Guide for IL-2: SRS](#quick-start-guide-for-il-2--srs)
+  * [**Installation for Clients and Servers**](#--installation-for-clients-and-servers--)
+  * [Setup for Clients](#setup-for-clients)
+      - [Client Settings](#client-settings)
+  * [Setup for Servers](#setup-for-servers)
 
 ## **Installation for Clients and Servers**
 
