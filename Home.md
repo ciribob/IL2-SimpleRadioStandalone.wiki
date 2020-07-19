@@ -8,26 +8,26 @@ Unzip contents of the IL2-SRS archive to any folder you wish - ensuring that you
 ## Setup for Clients
 
 1. Edit data/startup.cfg in the game directory - add the lines below at the bottom (without the game running):
-
+```
 [KEY = telemetrydevice]
       addr = "127.0.0.1"
       decimation = 2
       enable = true
       port = 4322
 [END]
-
+```
 
 If you use a Jet Seat / SimShaker and have an entry already as below:
-
+```
 [KEY = telemetrydevice]
     addr = "127.0.0.1"
     decimation = 2
     enable = true
     port = 29373
 [END]
-
+```
 Edit the entry to match below - adding the second   **addr = "127.0.0.1:4322"**
-
+```
 [KEY = telemetrydevice]
     addr = "127.0.0.1"
     **addr = "127.0.0.1:4322"**
@@ -35,7 +35,7 @@ Edit the entry to match below - adding the second   **addr = "127.0.0.1:4322"**
     enable = true
     port = 29373
 [END]
-
+```
 2. Run the **IL2-SRS-Client.exe **and keep it running in the background any time you launch IL-2. You can of course minimize the app.
 
 3. You can then configure speakers, microphones etc. The Optional Mic Output setting will send all Microphone output to your selected output device for recording etc. 
@@ -44,18 +44,18 @@ Use Preview Audio to check everything is working correctly
 
 Increase the Speaker Boost if you’re too quiet
 
-![alt_text](images/image1.png "image_tooltip")
+![alt_text](https://github.com/ciribob/IL2-SimpleRadioStandalone/blob/master/.github/image7.png?raw=true "image_tooltip")
 
 4. Make sure to bind in controls such as Push-to-Talk, Select Radio, Select Intercom and Toggle Overlay at a minimum. You can also bind hotkeys for channels or use the SRS overlay to change things. Note that SRS also detects joystick button presses to ease set up.
 
-![alt_text](images/image2.png "image_tooltip")
+![alt_text](https://github.com/ciribob/IL2-SimpleRadioStandalone/blob/master/.github/image5.png?raw=true "image_tooltip")
 
 
 5. On the SRS overlay which you can toggle On and Off - you can select the current channel, set the volume for the Radio and intercom and control its opacity. Other information will be displayed on the small info screen when you connect to a server. The red lights will turn green depending on whether you are speaking on the Radio or the Intercom.
 
 The window can also be resized as desired.
 
-![alt_text](images/image3.png "image_tooltip")
+![alt_text](https://github.com/ciribob/IL2-SimpleRadioStandalone/blob/master/.github/image4.png "image_tooltip")
 
 
 **NOTE: **The overlay does not appear in Full-Screen mode or in VR. To use the overlay buttons, you will also need to Alt-Tab to access it while in game. We strongly suggest you configure your Hotkeys for SRS to greatly simplify its usage. We also recommend IL2-SRS to be run in Windowed mode (which can still appear full screen) as there is no performance penalty
@@ -66,7 +66,7 @@ If you choose to manually enter the SRS server in advance of joining a game serv
 
 Enter the IP and port like so 192.168.2.23:6002
 
-![alt_text](images/image4.png "image_tooltip")
+![alt_text](https://github.com/ciribob/IL2-SimpleRadioStandalone/blob/master/.github/image7.png "image_tooltip")
 
 Once your SRS is set up, joining an IL-2 server that has SRS running with auto-connect will allow you to almost instantly begin communicating with your fellow pilots. All Clients will be initially dropped into Channel 1 by default. You can then change the channel.
 
@@ -103,16 +103,16 @@ Once your SRS is set up, joining an IL-2 server that has SRS running with auto-c
 
 3. Run the **sr-server.exe** and open ports 6002 TCP and UDP on your router or any firewalls by Port-Forwarding. Leave the app running in the background while your server is up and operating.
 
-![alt_text](images/image5.png "image_tooltip")
+![alt_text](https://github.com/ciribob/IL2-SimpleRadioStandalone/blob/master/.github/image6.png "image_tooltip")
 
 4. Add the public IP and port to DServer or the in-game server setup screen. Adding the public IP will automatically enable the **auto-connect** feature for clients. 
 
-![alt_text](images/image6.png "image_tooltip")
+![alt_text](https://github.com/ciribob/IL2-SimpleRadioStandalone/blob/master/.github/image2.png "image_tooltip")
 
 
 5. In the server settings - if you enable Coalition Security - only allies can hear each other. i.e Red to Red, Blue to Blue, Spectator to Spectator.
 
-![alt_text](images/image7.png "image_tooltip")
+![alt_text](https://github.com/ciribob/IL2-SimpleRadioStandalone/blob/master/.github/image1.png "image_tooltip")
 
 Client Admin - Allows you to see a list of clients currently connected, mute them temporarily, disconnect or ban them
 
