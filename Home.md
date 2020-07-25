@@ -12,7 +12,7 @@ Run the IL2-SRS Auto Updater
 
 OR
 
-Unzip contents of the IL2-SRS archive to any folder you wish - ensuring that you have write permission on that folder
+Unzip contents of the IL2-SRS archive to any folder you wish - ensuring that you have write permission on that folder and run the installer
 
 ## Setup for Clients
 
