@@ -8,6 +8,10 @@
 
 ## **Installation for Clients and Servers**
 
+Run the IL2-SRS Auto Updater
+
+OR
+
 Unzip contents of the IL2-SRS archive to any folder you wish - ensuring that you have write permission on that folder
 
 ## Setup for Clients
