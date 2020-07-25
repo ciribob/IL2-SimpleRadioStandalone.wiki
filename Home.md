@@ -12,6 +12,8 @@ Unzip contents of the IL2-SRS archive to any folder you wish - ensuring that you
 
 ## Setup for Clients
 
+**STEP 1 is only required if you don't use the installer. The installer will add these lines for you**
+
 1. Edit data/startup.cfg in the game directory - add the lines below at the bottom (without the game running):
 ```
 [KEY = telemetrydevice]
